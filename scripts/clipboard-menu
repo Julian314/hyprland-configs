@@ -1,0 +1,5 @@
+#!/bin/bash
+# Clipboard history (SUPER + CTRL + V), standing in for Omarchy's clipboard panel.
+# Needs the `wl-paste --watch cliphist store` watcher from autostart.lua.
+
+cliphist list | fzf --reverse --no-sort --no-info --prompt="Clipboard> " --delimiter='\t' --with-nth=2.. | cliphist decode | wl-copy

@@ -1,0 +1,33 @@
+#!/bin/bash
+# Toggle nightlight (SUPER + CTRL + N), modelled on omarchy-toggle-nightlight.
+
+ON_TEMP=4000
+OFF_TEMP=6500
+
+current_temp() {
+  hyprctl hyprsunset temperature 2>/dev/null | grep -oE '[0-9]+' | head -n1
+}
+
+if ! pgrep -x hyprsunset >/dev/null; then
+  setsid -f hyprsunset >/dev/null 2>&1
+fi
+
+if [[ -z $(current_temp) || $(current_temp) == "$OFF_TEMP" ]]; then
+  target=$ON_TEMP
+else
+  target=$OFF_TEMP
+fi
+
+# A freshly-started hyprsunset applies its default at the end of its boot,
+# so resend until the temperature sticks.
+for _ in {1..10}; do
+  hyprctl hyprsunset temperature "$target" >/dev/null 2>&1
+  sleep 0.2
+  [[ $(current_temp) == "$target" ]] && break
+done
+
+if [[ $target == "$ON_TEMP" ]]; then
+  notify-send -u low "Nightlight on"
+else
+  notify-send -u low "Nightlight off"
+fi

@@ -1,0 +1,18 @@
+#!/bin/bash
+# System menu (SUPER + ESCAPE), standing in for Omarchy's `omarchy-menu system`.
+
+choice=$(printf '%s\n' "Lock" "Suspend" "Logout" "Reboot" "Shutdown" | fzf --reverse --no-info --prompt="System> ")
+
+case "$choice" in
+  Lock) setsid -f hyprlock >/dev/null 2>&1 ;;
+  Suspend) systemctl suspend ;;
+  Logout)
+    if command -v hyprshutdown >/dev/null 2>&1; then
+      setsid -f hyprshutdown >/dev/null 2>&1
+    else
+      hyprctl dispatch 'hl.dsp.exit()' >/dev/null
+    fi
+    ;;
+  Reboot) systemctl reboot ;;
+  Shutdown) systemctl poweroff ;;
+esac

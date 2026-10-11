@@ -1,0 +1,10 @@
+#!/bin/bash
+# Toggle locking on idle (SUPER + CTRL + I), standing in for omarchy-toggle-idle.
+
+if pgrep -x hypridle >/dev/null; then
+  pkill -x hypridle
+  notify-send -u low "Stay awake" "Idle lock disabled"
+else
+  setsid -f hypridle >/dev/null 2>&1
+  notify-send -u low "Idle lock enabled"
+fi

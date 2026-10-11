@@ -1,0 +1,8 @@
+#!/bin/bash
+# Region screenshot (PRINT), opened in satty for annotating, saving and copying.
+
+region=$(slurp) || exit 0
+mkdir -p "$HOME/Pictures/Screenshots"
+grim -g "$region" - | satty --filename - \
+  --output-filename "$HOME/Pictures/Screenshots/screenshot-$(date +%Y%m%d-%H%M%S).png" \
+  --early-exit --copy-command wl-copy

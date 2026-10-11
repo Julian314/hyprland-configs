@@ -1,0 +1,13 @@
+#!/bin/bash
+# Start/stop a region screen recording (ALT + PRINT).
+
+if pgrep -x wf-recorder >/dev/null; then
+  pkill -INT -x wf-recorder
+  notify-send -u low "Screen recording saved" "$HOME/Videos"
+  exit 0
+fi
+
+region=$(slurp) || exit 0
+mkdir -p "$HOME/Videos"
+notify-send -u low "Screen recording started" "ALT + PRINT to stop"
+wf-recorder -g "$region" -f "$HOME/Videos/screenrecording-$(date +%Y%m%d-%H%M%S).mp4"
