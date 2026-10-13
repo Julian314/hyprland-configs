@@ -42,7 +42,7 @@ The file split matches Omarchy's `~/.config/hypr`:
 
 **SUPER + K** lists all of them. The main ones match Omarchy.
 
-Each monitor keeps one fixed workspace (left = 1, center = 2, right = 3), so the number keys pick monitors and windows instead of workspaces. Windows on a monitor are numbered left column first, then top to bottom.
+Every monitor has its own workspaces 1-9, like Omarchy on a single screen: SUPER + 1-9 only changes the focused monitor. Under the hood the left monitor holds workspaces 11-19, the center 21-29 and the right 31-39 (`o.monitor_order` in `monitors.lua`).
 
 | Keys | Action |
 |---|---|
@@ -53,10 +53,11 @@ Each monitor keeps one fixed workspace (left = 1, center = 2, right = 3), so the
 | SUPER + T / F / ALT + F / CTRL + F | Float, fullscreen, full width, tiled fullscreen |
 | SUPER + J / P / O / L | Toggle split, pseudo, pop out (float + pin), dwindle↔scrolling |
 | SUPER + arrows / SHIFT + arrows | Focus / swap windows |
-| SUPER + 1-0 | Focus window N on this monitor |
+| SUPER + 1-9 / SHIFT + 1-9 | Workspace N on this monitor / move window there |
 | SUPER + ALT + 1-3 | Focus monitor 1-3 (left to right) |
 | SUPER + SHIFT + ALT + 1-3 | Move window to monitor 1-3 |
-| SUPER + TAB / SHIFT + TAB (or SUPER + scroll) | Next / previous window on this monitor |
+| SUPER + TAB / SHIFT + TAB / CTRL + TAB | Next / previous / former workspace on this monitor (also SUPER + scroll) |
+| ALT + TAB | Next window on this workspace |
 | CTRL + ALT + TAB | Focus next monitor |
 | SUPER + S / ALT + S | Scratchpad / move window to scratchpad |
 | SUPER + G | Group windows (tabs) |

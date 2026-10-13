@@ -86,7 +86,6 @@ o.bind("CTRL + ALT + DELETE", "Close all windows", function()
   for _, window in ipairs(hl.get_windows()) do
     hl.dispatch(hl.dsp.window.close({ window = "address:" .. window.address }))
   end
-  hl.dispatch(hl.dsp.focus({ workspace = "1" }))
 end)
 
 o.bind("SUPER + J", "Toggle window split", hl.dsp.layout("togglesplit"))
@@ -142,100 +141,49 @@ o.bind("SUPER + RIGHT", "Focus on right window", hl.dsp.focus({ direction = "r" 
 o.bind("SUPER + UP", "Focus on above window", hl.dsp.focus({ direction = "u" }))
 o.bind("SUPER + DOWN", "Focus on below window", hl.dsp.focus({ direction = "d" }))
 
--- Each monitor keeps one workspace (monitors.lua), so number keys pick
--- monitors and the windows on them instead of switching workspaces.
-
--- Monitors numbered by where they sit: left to right, then top to bottom.
-local function monitors_in_order()
-  local monitors = hl.get_monitors()
-  table.sort(monitors, function(a, b)
-    if a.x ~= b.x then
-      return a.x < b.x
+-- Every monitor has its own workspaces 1-9 (monitors.lua): monitor n holds
+-- workspaces n1-n9, so number keys only ever change the focused monitor.
+local function monitor_index(name)
+  for index, output in ipairs(o.monitor_order) do
+    if output == name then
+      return index
     end
-    return a.y < b.y
-  end)
-  return monitors
+  end
 end
 
-local function point(value)
-  return value.x or value[1], value.y or value[2]
-end
-
--- Visible windows on the focused monitor, left column first, then top to bottom.
-local function windows_on_active_monitor()
+-- Workspace `slot` on the focused monitor. Monitors missing from
+-- o.monitor_order fall back to plain workspaces 1-9.
+local function workspace_on_active_monitor(slot)
   local monitor = hl.get_active_monitor()
-  local workspace = monitor and (monitor.active_special_workspace or monitor.active_workspace)
-  if not workspace then
-    return {}
-  end
-
-  local windows = {}
-  for _, window in ipairs(hl.get_windows({ mapped = true })) do
-    if not window.hidden and window.workspace and window.workspace.id == workspace.id then
-      table.insert(windows, window)
-    end
-  end
-
-  table.sort(windows, function(a, b)
-    local ax, ay = point(a.at)
-    local bx, by = point(b.at)
-    if ax ~= bx then
-      return ax < bx
-    end
-    return ay < by
-  end)
-  return windows
+  local index = monitor and monitor_index(monitor.name)
+  return tostring(index and index * 10 + slot or slot)
 end
 
-local function focus_window(window)
-  hl.dispatch(hl.dsp.focus({ window = "address:" .. window.address }))
-end
-
-local function focus_window_on_monitor(index)
+local function focus_workspace_on_monitor(slot)
   return function()
-    local window = windows_on_active_monitor()[index]
-    if window then
-      focus_window(window)
-    end
+    hl.dispatch(hl.dsp.focus({ workspace = workspace_on_active_monitor(slot) }))
   end
 end
 
-local function cycle_on_monitor(step)
+local function move_window_to_workspace_on_monitor(slot)
   return function()
-    local windows = windows_on_active_monitor()
-    if #windows == 0 then
-      return
-    end
-
-    local active = hl.get_active_window()
-    local current = 0
-    for index, window in ipairs(windows) do
-      if active and window.address == active.address then
-        current = index
-        break
-      end
-    end
-
-    if current == 0 then
-      focus_window(windows[1])
-    else
-      focus_window(windows[(current - 1 + step) % #windows + 1])
-    end
+    hl.dispatch(hl.dsp.window.move({ workspace = workspace_on_active_monitor(slot) }))
   end
 end
 
 local function focus_monitor(index)
   return function()
-    local monitor = monitors_in_order()[index]
-    if monitor then
-      hl.dispatch(hl.dsp.focus({ monitor = monitor.name }))
+    local output = o.monitor_order[index]
+    if output then
+      hl.dispatch(hl.dsp.focus({ monitor = output }))
     end
   end
 end
 
+-- Moves to whichever workspace that monitor is showing.
 local function move_window_to_monitor(index)
   return function()
-    local monitor = monitors_in_order()[index]
+    local monitor = o.monitor_order[index] and hl.get_monitor(o.monitor_order[index])
     local workspace = monitor and monitor.active_workspace
     if workspace then
       hl.dispatch(hl.dsp.window.move({ workspace = tostring(workspace.id) }))
@@ -243,19 +191,22 @@ local function move_window_to_monitor(index)
   end
 end
 
--- Keycodes 10-19 are the number row, whatever the keyboard layout.
-for index = 1, 10 do
-  local key = "code:" .. tostring(index + 9)
-  o.bind("SUPER + " .. key, "Focus window " .. index .. " on this monitor", focus_window_on_monitor(index))
-  o.bind("SUPER + ALT + " .. key, "Focus monitor " .. index, focus_monitor(index))
-  o.bind("SUPER + SHIFT + ALT + " .. key, "Move window to monitor " .. index, move_window_to_monitor(index))
+-- Keycodes 10-18 are the number row 1-9, whatever the keyboard layout.
+for slot = 1, 9 do
+  local key = "code:" .. tostring(slot + 9)
+  o.bind("SUPER + " .. key, "Switch to workspace " .. slot .. " on this monitor", focus_workspace_on_monitor(slot))
+  o.bind("SUPER + SHIFT + " .. key, "Move window to workspace " .. slot .. " on this monitor", move_window_to_workspace_on_monitor(slot))
+  o.bind("SUPER + ALT + " .. key, "Focus monitor " .. slot, focus_monitor(slot))
+  o.bind("SUPER + SHIFT + ALT + " .. key, "Move window to monitor " .. slot, move_window_to_monitor(slot))
 end
 
 o.bind("SUPER + S", "Toggle scratchpad", hl.dsp.workspace.toggle_special("scratchpad"))
 o.bind("SUPER + ALT + S", "Move window to scratchpad", hl.dsp.window.move({ workspace = "special:scratchpad", follow = false }))
 
-o.bind("SUPER + TAB", "Next window on this monitor", cycle_on_monitor(1))
-o.bind("SUPER + SHIFT + TAB", "Previous window on this monitor", cycle_on_monitor(-1))
+-- "m+1" only counts open workspaces on the focused monitor.
+o.bind("SUPER + TAB", "Next workspace on this monitor", hl.dsp.focus({ workspace = "m+1" }))
+o.bind("SUPER + SHIFT + TAB", "Previous workspace on this monitor", hl.dsp.focus({ workspace = "m-1" }))
+o.bind("SUPER + CTRL + TAB", "Former workspace on this monitor", hl.dsp.focus({ workspace = "previous_per_monitor" }))
 
 o.bind("SUPER + SHIFT + LEFT", "Swap window to the left", hl.dsp.window.swap({ direction = "l" }))
 o.bind("SUPER + SHIFT + RIGHT", "Swap window to the right", hl.dsp.window.swap({ direction = "r" }))
@@ -286,8 +237,8 @@ o.bind("SUPER + CTRL + code:21", "Shrink window left a lot", hl.dsp.window.resiz
 o.bind("SUPER + CTRL + SHIFT + code:20", "Shrink window up a lot", hl.dsp.window.resize({ x = 0, y = -300, relative = true }))
 o.bind("SUPER + CTRL + SHIFT + code:21", "Expand window down a lot", hl.dsp.window.resize({ x = 0, y = 300, relative = true }))
 
-o.bind("SUPER + mouse_down", "Next window on this monitor", cycle_on_monitor(1))
-o.bind("SUPER + mouse_up", "Previous window on this monitor", cycle_on_monitor(-1))
+o.bind("SUPER + mouse_down", "Next workspace on this monitor", hl.dsp.focus({ workspace = "m+1" }))
+o.bind("SUPER + mouse_up", "Previous workspace on this monitor", hl.dsp.focus({ workspace = "m-1" }))
 
 o.bind("SUPER + mouse:272", "Move window", hl.dsp.window.drag(), { mouse = true })
 o.bind("SUPER + mouse:273", "Resize window", hl.dsp.window.resize(), { mouse = true })

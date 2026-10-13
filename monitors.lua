@@ -26,8 +26,18 @@ hl.monitor({
   scale = 1,
 })
 
--- One fixed workspace per monitor, numbered left to right. Number keys pick
--- windows and monitors rather than workspaces (see bindings.lua).
-hl.workspace_rule({ workspace = "1", monitor = "HDMI-A-1", default = true, persistent = true })
-hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-2", default = true, persistent = true })
-hl.workspace_rule({ workspace = "3", monitor = "DP-1", default = true, persistent = true })
+-- Monitors in the order SUPER + ALT + 1-3 picks them: left, center, right.
+o.monitor_order = { "HDMI-A-1", "HDMI-A-2", "DP-1" }
+
+-- Each monitor gets its own workspaces 1-9: monitor n holds workspaces n1-n9,
+-- so SUPER + 1-9 only ever changes the focused monitor (see bindings.lua).
+for index, output in ipairs(o.monitor_order) do
+  for slot = 1, 9 do
+    hl.workspace_rule({
+      workspace = tostring(index * 10 + slot),
+      monitor = output,
+      default = slot == 1,
+      persistent = slot == 1,
+    })
+  end
+end
