@@ -16,6 +16,9 @@ sudo pacman -S --needed \
 
 git clone https://github.com/Julian314/hyprland-configs ~/.config/hypr
 # or symlink an existing checkout:  ln -s ~/Projects/hyprland-configs ~/.config/hypr
+
+# waybar reads its config from the repo
+ln -s hypr/waybar ~/.config/waybar
 ```
 
 Then log in to Hyprland and check `hyprctl configerrors`.
@@ -36,6 +39,7 @@ The file split matches Omarchy's `~/.config/hypr`:
 | `bindings.lua` | Keybindings |
 | `autostart.lua` | polkit, dunst, waybar, hypridle, cliphist |
 | `hypridle.conf` / `hyprlock.conf` / `hyprsunset.conf` | Idle (lock after 5 min), lock screen, nightlight |
+| `waybar/` | Top bar (symlinked to `~/.config/waybar`); per-monitor workspaces 1-5 |
 | `scripts/` | Small replacements for Omarchy menus: system menu, clipboard, screenshot, … |
 
 ## Keybindings
