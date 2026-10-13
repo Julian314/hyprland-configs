@@ -40,7 +40,9 @@ The file split matches Omarchy's `~/.config/hypr`:
 
 ## Keybindings
 
-**SUPER + K** lists all of them. The main ones match Omarchy:
+**SUPER + K** lists all of them. The main ones match Omarchy.
+
+Each monitor keeps one fixed workspace (left = 1, center = 2, right = 3), so the number keys pick monitors and windows instead of workspaces. Windows on a monitor are numbered left column first, then top to bottom.
 
 | Keys | Action |
 |---|---|
@@ -51,15 +53,17 @@ The file split matches Omarchy's `~/.config/hypr`:
 | SUPER + T / F / ALT + F / CTRL + F | Float, fullscreen, full width, tiled fullscreen |
 | SUPER + J / P / O / L | Toggle split, pseudo, pop out (float + pin), dwindle↔scrolling |
 | SUPER + arrows / SHIFT + arrows | Focus / swap windows |
-| SUPER + 1-0 / SHIFT + 1-0 / SHIFT + ALT + 1-0 | Workspace / move window / move silently |
-| SUPER + TAB / SHIFT + TAB / CTRL + TAB | Next / previous / former workspace |
-| SUPER + SHIFT + ALT + arrows | Move workspace to another monitor |
+| SUPER + 1-0 | Focus window N on this monitor |
+| SUPER + ALT + 1-3 | Focus monitor 1-3 (left to right) |
+| SUPER + SHIFT + ALT + 1-3 | Move window to monitor 1-3 |
+| SUPER + TAB / SHIFT + TAB (or SUPER + scroll) | Next / previous window on this monitor |
 | CTRL + ALT + TAB | Focus next monitor |
 | SUPER + S / ALT + S | Scratchpad / move window to scratchpad |
 | SUPER + G | Group windows (tabs) |
 | SUPER + ' / ^ (+SHIFT, +ALT, +CTRL) | Resize |
 | SUPER + C / V / X | Universal copy / paste / cut (works in terminals too) |
 | SUPER + CTRL + V | Clipboard history |
+| SUPER + B / ALT + B | LibreWolf / Firefox |
 | SUPER + SHIFT + B / SHIFT + ALT + B | LibreWolf / Mullvad Browser |
 | SUPER + SHIFT + F / N / D | Dolphin / editor / Discord |
 | PRINT / ALT + PRINT / SUPER + PRINT | Screenshot (satty) / screen recording / colour picker |
