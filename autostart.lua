@@ -12,6 +12,9 @@ hl.on("hyprland.start", function()
   -- Clipboard history for SUPER + CTRL + V.
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")
+
+  -- ProtonVPN: wait for network + keyring, retry a few times.
+  hl.exec_cmd("sh -c 'nm-online -q -t 30; sleep 5; for i in 1 2 3; do protonvpn connect && break; sleep 10; done'")
 end)
 
 -- Extra autostart processes.
