@@ -143,9 +143,12 @@ o.bind("SUPER + DOWN", "Focus on below window", hl.dsp.focus({ direction = "d" }
 
 -- Every monitor has its own workspaces 1-9 (monitors.lua): monitor n holds
 -- workspaces n1-n9, so number keys only ever change the focused monitor.
+-- o.monitor_order holds "desc:..." selectors, so resolve each to its current
+-- port name before comparing.
 local function monitor_index(name)
   for index, output in ipairs(o.monitor_order) do
-    if output == name then
+    local monitor = hl.get_monitor(output)
+    if monitor and monitor.name == name then
       return index
     end
   end

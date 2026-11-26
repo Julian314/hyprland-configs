@@ -52,7 +52,8 @@
     // },
     // Each bar shows only its own monitor's workspaces. Monitor n holds
     // Hyprland workspaces n1-n9 (~/.config/hypr/monitors.lua), so the labels
-    // drop the monitor digit and every bar reads 1-9. 1-5 always show, like Omarchy.
+    // drop the monitor digit and every bar reads 1-9. 1-5 always show because
+    // monitors.lua makes them persistent (keyed by monitor, not port name).
     "hyprland/workspaces": {
         "all-outputs": false,
         "on-click": "activate",
@@ -85,11 +86,6 @@
             "37": "7",
             "38": "8",
             "39": "9"
-        },
-        "persistent-workspaces": {
-            "HDMI-A-1": [11, 12, 13, 14, 15],
-            "HDMI-A-2": [21, 22, 23, 24, 25],
-            "DP-1": [31, 32, 33, 34, 35]
         }
     },
     "keyboard-state": {
