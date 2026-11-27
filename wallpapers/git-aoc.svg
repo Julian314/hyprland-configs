@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="CaskaydiaMono Nerd Font Mono" xml:space="preserve">
+<defs>
+<radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#1a1b26"/><stop offset="1" stop-color="#16161e"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a9b1d6"/></marker>
+<marker id="arrow-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#565f89"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<text x="54.0" y="133.8" font-size="65.00" fill="#ff9e64" font-weight="bold" text-anchor="start" >git</text>
+<rect x="190.5" y="93.5" width="3" height="42.9" fill="#292e42"/>
+<text x="210.0" y="126.0" font-size="27.30" fill="#565f89" font-weight="normal" text-anchor="start" >commands below start with  git  unless shown otherwise</text>
+<rect x="54.0" y="213.0" width="271.8" height="59.0" rx="10" fill="#1f2335" stroke="#a9b1d6" stroke-width="2"/>
+<text x="189.9" y="248.1" font-size="16.80" fill="#a9b1d6" font-weight="bold" text-anchor="middle" >Working dir</text>
+<rect x="567.4" y="213.0" width="271.8" height="59.0" rx="10" fill="#1f2335" stroke="#9ece6a" stroke-width="2"/>
+<text x="703.3" y="248.1" font-size="16.80" fill="#9ece6a" font-weight="bold" text-anchor="middle" >Staging</text>
+<rect x="1080.8" y="213.0" width="271.8" height="59.0" rx="10" fill="#1f2335" stroke="#7aa2f7" stroke-width="2"/>
+<text x="1216.7" y="248.1" font-size="16.80" fill="#7aa2f7" font-weight="bold" text-anchor="middle" >Local repo</text>
+<rect x="1594.2" y="213.0" width="271.8" height="59.0" rx="10" fill="#1f2335" stroke="#bb9af7" stroke-width="2"/>
+<text x="1730.1" y="248.1" font-size="16.80" fill="#bb9af7" font-weight="bold" text-anchor="middle" >Remote</text>
+<line x1="335.8" y1="231.9" x2="553.4" y2="231.9" stroke="#a9b1d6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="446.6" y="224.7" font-size="15.20" fill="#c0caf5" font-weight="normal" text-anchor="middle" >add</text>
+<line x1="557.4" y1="253.1" x2="339.8" y2="253.1" stroke="#565f89" stroke-width="2" marker-end="url(#arrow-dim)"/>
+<text x="446.6" y="271.5" font-size="13.60" fill="#565f89" font-weight="normal" text-anchor="middle" >restore --staged</text>
+<line x1="849.2" y1="231.9" x2="1066.8" y2="231.9" stroke="#a9b1d6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="960.0" y="224.7" font-size="15.20" fill="#c0caf5" font-weight="normal" text-anchor="middle" >commit</text>
+<line x1="1070.8" y1="253.1" x2="853.2" y2="253.1" stroke="#565f89" stroke-width="2" marker-end="url(#arrow-dim)"/>
+<text x="960.0" y="271.5" font-size="13.60" fill="#565f89" font-weight="normal" text-anchor="middle" >reset --soft HEAD~1</text>
+<line x1="1362.6" y1="231.9" x2="1580.2" y2="231.9" stroke="#a9b1d6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1473.4" y="224.7" font-size="15.20" fill="#c0caf5" font-weight="normal" text-anchor="middle" >push</text>
+<line x1="1584.2" y1="253.1" x2="1366.6" y2="253.1" stroke="#565f89" stroke-width="2" marker-end="url(#arrow-dim)"/>
+<text x="1473.4" y="271.5" font-size="13.60" fill="#565f89" font-weight="normal" text-anchor="middle" >fetch / pull</text>
+<rect x="54.0" y="320.0" width="583.3" height="221.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="54.0" y="329.6" width="3.5" height="202.2" rx="1.6" fill="#7aa2f7"/>
+<text x="74.0" y="349.6" font-size="16.80" fill="#7aa2f7" font-weight="bold" text-anchor="start" letter-spacing="1">INSPECT</text>
+<text x="74.0" y="382.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >status -sb</text>
+<text x="355.6" y="382.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >short status + branch</text>
+<text x="74.0" y="406.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >log --oneline --graph --all</text>
+<text x="355.6" y="406.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >history graph</text>
+<text x="74.0" y="430.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >log -p &lt;file&gt;</text>
+<text x="355.6" y="430.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >history of a file</text>
+<text x="74.0" y="454.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >diff</text>
+<text x="355.6" y="454.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >unstaged changes</text>
+<text x="74.0" y="478.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >diff --staged</text>
+<text x="355.6" y="478.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >staged changes</text>
+<text x="74.0" y="502.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >show &lt;sha&gt;</text>
+<text x="355.6" y="502.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >show a commit</text>
+<text x="74.0" y="526.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >blame &lt;file&gt;</text>
+<text x="355.6" y="526.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >who changed each line</text>
+<rect x="668.3" y="320.0" width="583.3" height="245.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="668.3" y="329.6" width="3.5" height="226.2" rx="1.6" fill="#9ece6a"/>
+<text x="688.3" y="349.6" font-size="16.80" fill="#9ece6a" font-weight="bold" text-anchor="start" letter-spacing="1">STAGE &amp; COMMIT</text>
+<text x="688.3" y="382.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >add &lt;file&gt;</text>
+<text x="941.1" y="382.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >stage a file</text>
+<text x="688.3" y="406.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >add -p</text>
+<text x="941.1" y="406.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >stage hunk by hunk</text>
+<text x="688.3" y="430.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >add -A</text>
+<text x="941.1" y="430.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >stage everything</text>
+<text x="688.3" y="454.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >restore --staged &lt;f&gt;</text>
+<text x="941.1" y="454.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >unstage</text>
+<text x="688.3" y="478.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >commit -m "msg"</text>
+<text x="941.1" y="478.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >commit staged</text>
+<text x="688.3" y="502.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >commit -am "msg"</text>
+<text x="941.1" y="502.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >stage tracked + commit</text>
+<text x="688.3" y="526.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >commit --amend --no-edit</text>
+<text x="941.1" y="526.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >add to last commit</text>
+<text x="688.3" y="550.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >commit --amend -m "msg"</text>
+<text x="941.1" y="550.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >reword last commit</text>
+<rect x="1282.7" y="320.0" width="583.3" height="245.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1282.7" y="329.6" width="3.5" height="226.2" rx="1.6" fill="#bb9af7"/>
+<text x="1302.7" y="349.6" font-size="16.80" fill="#bb9af7" font-weight="bold" text-anchor="start" letter-spacing="1">BRANCHES</text>
+<text x="1302.7" y="382.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >branch -vv</text>
+<text x="1526.7" y="382.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >list + upstream</text>
+<text x="1302.7" y="406.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >switch &lt;name&gt;</text>
+<text x="1526.7" y="406.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >change branch</text>
+<text x="1302.7" y="430.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >switch -c &lt;name&gt;</text>
+<text x="1526.7" y="430.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >create + switch</text>
+<text x="1302.7" y="454.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >switch -</text>
+<text x="1526.7" y="454.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >previous branch</text>
+<text x="1302.7" y="478.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >branch -m &lt;new&gt;</text>
+<text x="1526.7" y="478.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >rename current</text>
+<text x="1302.7" y="502.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >branch -d &lt;name&gt;</text>
+<text x="1526.7" y="502.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >delete (merged)</text>
+<text x="1302.7" y="526.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >branch -D &lt;name&gt;</text>
+<text x="1526.7" y="526.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >force delete</text>
+<text x="1302.7" y="550.1" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >push origin -d &lt;name&gt;</text>
+<text x="1526.7" y="550.1" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >delete remote branch</text>
+<rect x="54.0" y="555.9" width="583.3" height="221.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="54.0" y="565.5" width="3.5" height="202.2" rx="1.6" fill="#7dcfff"/>
+<text x="74.0" y="585.5" font-size="16.80" fill="#7dcfff" font-weight="bold" text-anchor="start" letter-spacing="1">REMOTE &amp; SYNC</text>
+<text x="74.0" y="617.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >clone &lt;url&gt;</text>
+<text x="317.2" y="617.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >copy a repo</text>
+<text x="74.0" y="641.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >remote -v</text>
+<text x="317.2" y="641.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >list remotes</text>
+<text x="74.0" y="665.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >fetch -p</text>
+<text x="317.2" y="665.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >fetch + prune</text>
+<text x="74.0" y="689.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >pull --rebase</text>
+<text x="317.2" y="689.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >pull, linear history</text>
+<text x="74.0" y="713.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >push</text>
+<text x="317.2" y="713.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >push current branch</text>
+<text x="74.0" y="737.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >push -u origin HEAD</text>
+<text x="317.2" y="737.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >first push, set upstream</text>
+<text x="74.0" y="761.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >push --force-with-lease</text>
+<text x="317.2" y="761.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >safe force push</text>
+<rect x="668.3" y="579.9" width="583.3" height="221.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="668.3" y="589.5" width="3.5" height="202.2" rx="1.6" fill="#ff9e64"/>
+<text x="688.3" y="609.5" font-size="16.80" fill="#ff9e64" font-weight="bold" text-anchor="start" letter-spacing="1">MERGE &amp; REBASE</text>
+<text x="688.3" y="641.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >merge &lt;branch&gt;</text>
+<text x="912.3" y="641.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >merge into current</text>
+<text x="688.3" y="665.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >rebase master</text>
+<text x="912.3" y="665.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >replay onto master</text>
+<text x="688.3" y="689.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >rebase -i HEAD~3</text>
+<text x="912.3" y="689.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >squash / reorder / edit</text>
+<text x="688.3" y="713.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >rebase --continue</text>
+<text x="912.3" y="713.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >after fixing conflicts</text>
+<text x="688.3" y="737.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >merge|rebase --abort</text>
+<text x="912.3" y="737.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >give up, back to before</text>
+<text x="688.3" y="761.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >checkout --theirs &lt;f&gt;</text>
+<text x="912.3" y="761.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >take their side (--ours)</text>
+<text x="688.3" y="785.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >cherry-pick &lt;sha&gt;</text>
+<text x="912.3" y="785.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >copy a commit here</text>
+<rect x="1282.7" y="579.9" width="583.3" height="221.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1282.7" y="589.5" width="3.5" height="202.2" rx="1.6" fill="#f7768e"/>
+<text x="1302.7" y="609.5" font-size="16.80" fill="#f7768e" font-weight="bold" text-anchor="start" letter-spacing="1">UNDO</text>
+<text x="1302.7" y="641.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >restore &lt;file&gt;</text>
+<text x="1507.5" y="641.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >discard file changes</text>
+<text x="1302.7" y="665.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >reset --soft HEAD~1</text>
+<text x="1507.5" y="665.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >undo commit, keep staged</text>
+<text x="1302.7" y="689.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >reset HEAD~1</text>
+<text x="1507.5" y="689.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >undo commit, keep changes</text>
+<text x="1302.7" y="713.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >reset --hard HEAD~1</text>
+<text x="1507.5" y="713.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >drop commit + changes (!)</text>
+<text x="1302.7" y="737.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >revert &lt;sha&gt;</text>
+<text x="1507.5" y="737.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >new commit that undoes</text>
+<text x="1302.7" y="761.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >reflog</text>
+<text x="1507.5" y="761.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >find 'lost' commits</text>
+<text x="1302.7" y="785.9" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >clean -fdn / -fd</text>
+<text x="1507.5" y="785.9" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >preview / delete untracked</text>
+<rect x="54.0" y="791.7" width="583.3" height="197.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="54.0" y="801.3" width="3.5" height="178.2" rx="1.6" fill="#e0af68"/>
+<text x="74.0" y="821.3" font-size="16.80" fill="#e0af68" font-weight="bold" text-anchor="start" letter-spacing="1">STASH</text>
+<text x="74.0" y="853.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash -u</text>
+<text x="298.0" y="853.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >save WIP incl. untracked</text>
+<text x="74.0" y="877.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash list</text>
+<text x="298.0" y="877.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >list stashes</text>
+<text x="74.0" y="901.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash pop</text>
+<text x="298.0" y="901.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >apply + drop latest</text>
+<text x="74.0" y="925.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash apply stash@{1}</text>
+<text x="298.0" y="925.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >apply, keep it</text>
+<text x="74.0" y="949.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash show -p</text>
+<text x="298.0" y="949.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >view latest stash</text>
+<text x="74.0" y="973.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >stash drop</text>
+<text x="298.0" y="973.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >delete latest</text>
+<rect x="668.3" y="815.7" width="583.3" height="173.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="668.3" y="825.3" width="3.5" height="154.2" rx="1.6" fill="#73daca"/>
+<text x="688.3" y="845.3" font-size="16.80" fill="#73daca" font-weight="bold" text-anchor="start" letter-spacing="1">TAGS &amp; SEARCH</text>
+<text x="688.3" y="877.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >tag -a v1.0 -m "msg"</text>
+<text x="912.3" y="877.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >annotated tag</text>
+<text x="688.3" y="901.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >push --tags</text>
+<text x="912.3" y="901.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >push tags</text>
+<text x="688.3" y="925.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >log -S "text"</text>
+<text x="912.3" y="925.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >commits adding/removing text</text>
+<text x="688.3" y="949.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >log --since="2 weeks"</text>
+<text x="912.3" y="949.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >recent commits</text>
+<text x="688.3" y="973.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >bisect start/good/bad</text>
+<text x="912.3" y="973.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >find the bad commit</text>
+<rect x="1282.7" y="815.7" width="583.3" height="197.4" rx="8.8" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1282.7" y="825.3" width="3.5" height="178.2" rx="1.6" fill="#9ece6a"/>
+<text x="1302.7" y="845.3" font-size="16.80" fill="#9ece6a" font-weight="bold" text-anchor="start" letter-spacing="1">GITHUB CLI</text>
+<text x="1302.7" y="877.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh repo clone o/r</text>
+<text x="1507.5" y="877.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >clone from GitHub</text>
+<text x="1302.7" y="901.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh pr create</text>
+<text x="1507.5" y="901.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >open a pull request</text>
+<text x="1302.7" y="925.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh pr list / status</text>
+<text x="1507.5" y="925.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >PRs in this repo</text>
+<text x="1302.7" y="949.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh pr checkout &lt;n&gt;</text>
+<text x="1507.5" y="949.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >check out PR #n</text>
+<text x="1302.7" y="973.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh pr view --web</text>
+<text x="1507.5" y="973.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >open PR in browser</text>
+<text x="1302.7" y="997.8" font-size="16.00" fill="#c0caf5" font-weight="bold" text-anchor="start" >gh run watch</text>
+<text x="1507.5" y="997.8" font-size="16.00" fill="#a9b1d6" font-weight="normal" text-anchor="start" >follow CI run</text>
+<text x="1866.0" y="1047.6" font-size="13.00" fill="#292e42" font-weight="normal" text-anchor="end" >regenerate: python3 ~/.config/hypr/wallpapers/gen_cheatsheets.py</text>
+</svg>

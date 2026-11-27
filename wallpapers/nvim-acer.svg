@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440" font-family="CaskaydiaMono Nerd Font Mono" xml:space="preserve">
+<defs>
+<radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#1a1b26"/><stop offset="1" stop-color="#16161e"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a9b1d6"/></marker>
+<marker id="arrow-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#565f89"/></marker>
+</defs>
+<rect width="2560" height="1440" fill="url(#bg)"/>
+<text x="72.0" y="167.9" font-size="86.00" fill="#7aa2f7" font-weight="bold" text-anchor="start" >LazyVim</text>
+<rect x="459.0" y="114.6" width="3" height="56.8" fill="#292e42"/>
+<text x="484.8" y="157.6" font-size="33.39" fill="#565f89" font-weight="normal" text-anchor="start" >SPC = &lt;leader&gt; = Space  ·  press SPC and wait for the which-key menu  ·  SPC sk searches all keymaps</text>
+<rect x="72.0" y="249.8" width="573.2" height="349.4" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="72.0" y="262.3" width="4.6" height="324.5" rx="2.1" fill="#9ece6a"/>
+<text x="97.9" y="288.2" font-size="21.79" fill="#9ece6a" font-weight="bold" text-anchor="start" letter-spacing="1">GENERAL</text>
+<text x="97.9" y="330.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC</text>
+<text x="201.7" y="330.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >leader key (Space), wait for menu</text>
+<text x="97.9" y="361.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC e</text>
+<text x="201.7" y="361.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >Neo-tree: focus, close if inside</text>
+<text x="97.9" y="392.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-s&gt;</text>
+<text x="201.7" y="392.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >save file</text>
+<text x="97.9" y="423.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC qq</text>
+<text x="201.7" y="423.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >quit all</text>
+<text x="97.9" y="454.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC qs</text>
+<text x="201.7" y="454.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >restore session</text>
+<text x="97.9" y="486.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC l</text>
+<text x="201.7" y="486.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >Lazy (plugins)</text>
+<text x="97.9" y="517.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC cm</text>
+<text x="201.7" y="517.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >Mason (LSP / tools)</text>
+<text x="97.9" y="548.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC fn</text>
+<text x="201.7" y="548.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >new file</text>
+<text x="97.9" y="579.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC sk</text>
+<text x="201.7" y="579.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >search keymaps</text>
+<rect x="686.2" y="249.8" width="573.2" height="380.6" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="686.2" y="262.3" width="4.6" height="355.7" rx="2.1" fill="#7aa2f7"/>
+<text x="712.2" y="288.2" font-size="21.79" fill="#7aa2f7" font-weight="bold" text-anchor="start" letter-spacing="1">FIND  (SNACKS PICKER)</text>
+<text x="712.2" y="330.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC SPC</text>
+<text x="865.7" y="330.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >find files (root)</text>
+<text x="712.2" y="361.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ff  fF</text>
+<text x="865.7" y="361.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >find files root / cwd</text>
+<text x="712.2" y="392.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC fr</text>
+<text x="865.7" y="392.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >recent files</text>
+<text x="712.2" y="423.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ,</text>
+<text x="865.7" y="423.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >switch buffer</text>
+<text x="712.2" y="454.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC /</text>
+<text x="865.7" y="454.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >grep (root)</text>
+<text x="712.2" y="486.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC sw</text>
+<text x="865.7" y="486.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >grep word / selection</text>
+<text x="712.2" y="517.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC fc</text>
+<text x="865.7" y="517.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >find config file</text>
+<text x="712.2" y="548.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC sh</text>
+<text x="865.7" y="548.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >help pages</text>
+<text x="712.2" y="579.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC sr</text>
+<text x="865.7" y="579.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >search &amp; replace (grug-far)</text>
+<text x="712.2" y="610.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC sR</text>
+<text x="865.7" y="610.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >resume last picker</text>
+<rect x="1300.5" y="249.8" width="573.2" height="318.3" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1300.5" y="262.3" width="4.6" height="293.4" rx="2.1" fill="#7dcfff"/>
+<text x="1326.4" y="288.2" font-size="21.79" fill="#7dcfff" font-weight="bold" text-anchor="start" letter-spacing="1">NAVIGATE</text>
+<text x="1326.4" y="330.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >s</text>
+<text x="1504.9" y="330.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >flash jump (type 2 chars)</text>
+<text x="1326.4" y="361.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >S</text>
+<text x="1504.9" y="361.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >flash treesitter select</text>
+<text x="1326.4" y="392.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-h/j/k/l&gt;</text>
+<text x="1504.9" y="392.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >go to left/down/up/right win</text>
+<text x="1326.4" y="423.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >H  L</text>
+<text x="1504.9" y="423.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >prev / next buffer</text>
+<text x="1326.4" y="454.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >[b  ]b</text>
+<text x="1504.9" y="454.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >prev / next buffer</text>
+<text x="1326.4" y="486.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;A-j&gt;  &lt;A-k&gt;</text>
+<text x="1504.9" y="486.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >move line down / up</text>
+<text x="1326.4" y="517.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >[q  ]q</text>
+<text x="1504.9" y="517.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >prev / next quickfix</text>
+<text x="1326.4" y="548.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-Arrows&gt;</text>
+<text x="1504.9" y="548.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >resize window</text>
+<rect x="1914.8" y="249.8" width="573.2" height="318.3" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1914.8" y="262.3" width="4.6" height="293.4" rx="2.1" fill="#bb9af7"/>
+<text x="1940.7" y="288.2" font-size="21.79" fill="#bb9af7" font-weight="bold" text-anchor="start" letter-spacing="1">BUFFERS &amp; WINDOWS</text>
+<text x="1940.7" y="330.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC bd</text>
+<text x="2106.7" y="330.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >delete buffer</text>
+<text x="1940.7" y="361.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC bo</text>
+<text x="2106.7" y="361.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >delete other buffers</text>
+<text x="1940.7" y="392.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC bb</text>
+<text x="2106.7" y="392.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >alternate buffer</text>
+<text x="1940.7" y="423.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC -</text>
+<text x="2106.7" y="423.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >split below</text>
+<text x="1940.7" y="454.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC |</text>
+<text x="2106.7" y="454.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >split right</text>
+<text x="1940.7" y="486.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC wd</text>
+<text x="2106.7" y="486.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >close window</text>
+<text x="1940.7" y="517.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC wm</text>
+<text x="2106.7" y="517.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >zoom window</text>
+<text x="1940.7" y="548.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC TAB TAB</text>
+<text x="2106.7" y="548.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >new tab</text>
+<rect x="1300.5" y="586.8" width="573.2" height="442.8" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1300.5" y="599.3" width="4.6" height="417.9" rx="2.1" fill="#ff9e64"/>
+<text x="1326.4" y="625.2" font-size="21.79" fill="#ff9e64" font-weight="bold" text-anchor="start" letter-spacing="1">LSP / CODE</text>
+<text x="1326.4" y="667.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >gd</text>
+<text x="1504.9" y="667.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >go to definition</text>
+<text x="1326.4" y="698.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >gr</text>
+<text x="1504.9" y="698.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >references</text>
+<text x="1326.4" y="729.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >gI  gy</text>
+<text x="1504.9" y="729.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >implementation / type def</text>
+<text x="1326.4" y="760.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >gD</text>
+<text x="1504.9" y="760.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >declaration</text>
+<text x="1326.4" y="791.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >K  gK</text>
+<text x="1504.9" y="791.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >hover docs / signature</text>
+<text x="1326.4" y="822.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ca</text>
+<text x="1504.9" y="822.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >code action</text>
+<text x="1326.4" y="854.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC cr</text>
+<text x="1504.9" y="854.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >rename symbol</text>
+<text x="1326.4" y="885.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC cf</text>
+<text x="1504.9" y="885.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >format (autoformat is off)</text>
+<text x="1326.4" y="916.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC cd</text>
+<text x="1504.9" y="916.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >line diagnostics</text>
+<text x="1326.4" y="947.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >]d [d  ]e [e</text>
+<text x="1504.9" y="947.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >next / prev diag / error</text>
+<text x="1326.4" y="978.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ss</text>
+<text x="1504.9" y="978.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >document symbols</text>
+<text x="1326.4" y="1009.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC xx</text>
+<text x="1504.9" y="1009.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >Trouble diagnostics</text>
+<rect x="1914.8" y="586.8" width="573.2" height="256.1" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1914.8" y="599.3" width="4.6" height="231.2" rx="2.1" fill="#73daca"/>
+<text x="1940.7" y="625.2" font-size="21.79" fill="#73daca" font-weight="bold" text-anchor="start" letter-spacing="1">COMPLETION  (BLINK)</text>
+<text x="1940.7" y="667.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;CR&gt;</text>
+<text x="2131.6" y="667.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >accept</text>
+<text x="1940.7" y="698.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-n&gt;  &lt;C-p&gt;</text>
+<text x="2131.6" y="698.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >next / prev item</text>
+<text x="1940.7" y="729.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-Space&gt;</text>
+<text x="2131.6" y="729.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >open menu / docs</text>
+<text x="1940.7" y="760.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-e&gt;</text>
+<text x="2131.6" y="760.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >close menu</text>
+<text x="1940.7" y="791.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;Tab&gt; &lt;S-Tab&gt;</text>
+<text x="2131.6" y="791.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >jump in snippet</text>
+<text x="1940.7" y="822.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >gco  gcO</text>
+<text x="2131.6" y="822.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >add comment below / above</text>
+<rect x="72.0" y="617.9" width="573.2" height="380.6" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="72.0" y="630.4" width="4.6" height="355.7" rx="2.1" fill="#f7768e"/>
+<text x="97.9" y="656.3" font-size="21.79" fill="#f7768e" font-weight="bold" text-anchor="start" letter-spacing="1">GIT</text>
+<text x="97.9" y="698.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gg</text>
+<text x="276.4" y="698.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >lazygit</text>
+<text x="97.9" y="729.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gs</text>
+<text x="276.4" y="729.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >status picker</text>
+<text x="97.9" y="760.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gl</text>
+<text x="276.4" y="760.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >log</text>
+<text x="97.9" y="791.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gf</text>
+<text x="276.4" y="791.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >current file history</text>
+<text x="97.9" y="822.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gb</text>
+<text x="276.4" y="822.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >blame line</text>
+<text x="97.9" y="854.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC gB</text>
+<text x="276.4" y="854.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >open in browser</text>
+<text x="97.9" y="885.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >]h  [h</text>
+<text x="276.4" y="885.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >next / prev hunk</text>
+<text x="97.9" y="916.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ghs  ghr</text>
+<text x="276.4" y="916.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >stage / reset hunk</text>
+<text x="97.9" y="947.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ghp</text>
+<text x="276.4" y="947.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >preview hunk</text>
+<text x="97.9" y="978.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ghd</text>
+<text x="276.4" y="978.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >diff this file</text>
+<rect x="686.2" y="649.1" width="573.2" height="256.1" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="686.2" y="661.5" width="4.6" height="231.2" rx="2.1" fill="#e0af68"/>
+<text x="712.2" y="687.4" font-size="21.79" fill="#e0af68" font-weight="bold" text-anchor="start" letter-spacing="1">PYTHON  (CUSTOM)</text>
+<text x="712.2" y="729.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC rr</text>
+<text x="828.4" y="729.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run file</text>
+<text x="712.2" y="760.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ra</text>
+<text x="828.4" y="760.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run file with args</text>
+<text x="712.2" y="791.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC rp</text>
+<text x="828.4" y="791.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >Python REPL</text>
+<text x="712.2" y="822.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC cv</text>
+<text x="828.4" y="822.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >select venv</text>
+<text x="712.2" y="854.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dPt</text>
+<text x="828.4" y="854.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >debug test method</text>
+<text x="712.2" y="885.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dPc</text>
+<text x="828.4" y="885.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >debug test class</text>
+<rect x="1914.8" y="861.5" width="573.2" height="349.4" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="1914.8" y="874.0" width="4.6" height="324.5" rx="2.1" fill="#f7768e"/>
+<text x="1940.7" y="899.9" font-size="21.79" fill="#f7768e" font-weight="bold" text-anchor="start" letter-spacing="1">DEBUG  (DAP)</text>
+<text x="1940.7" y="942.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC db</text>
+<text x="2094.2" y="942.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >toggle breakpoint</text>
+<text x="1940.7" y="973.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dB</text>
+<text x="2094.2" y="973.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >conditional breakpoint</text>
+<text x="1940.7" y="1004.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dc</text>
+<text x="2094.2" y="1004.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >start / continue</text>
+<text x="1940.7" y="1035.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dO</text>
+<text x="2094.2" y="1035.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >step over</text>
+<text x="1940.7" y="1066.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC di  do</text>
+<text x="2094.2" y="1066.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >step into / out</text>
+<text x="1940.7" y="1097.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dC</text>
+<text x="2094.2" y="1097.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run to cursor</text>
+<text x="1940.7" y="1128.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC de</text>
+<text x="2094.2" y="1128.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >eval expression</text>
+<text x="1940.7" y="1159.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC du</text>
+<text x="2094.2" y="1159.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >toggle DAP UI</text>
+<text x="1940.7" y="1191.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC dt</text>
+<text x="2094.2" y="1191.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >terminate</text>
+<rect x="686.2" y="923.8" width="573.2" height="318.3" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="686.2" y="936.2" width="4.6" height="293.4" rx="2.1" fill="#9ece6a"/>
+<text x="712.2" y="962.2" font-size="21.79" fill="#9ece6a" font-weight="bold" text-anchor="start" letter-spacing="1">TEST  (NEOTEST)</text>
+<text x="712.2" y="1004.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC tt</text>
+<text x="815.9" y="1004.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run file</text>
+<text x="712.2" y="1035.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC tr</text>
+<text x="815.9" y="1035.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run nearest</text>
+<text x="712.2" y="1066.5" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC tT</text>
+<text x="815.9" y="1066.5" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run all test files</text>
+<text x="712.2" y="1097.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC tl</text>
+<text x="815.9" y="1097.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >run last</text>
+<text x="712.2" y="1128.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC td</text>
+<text x="815.9" y="1128.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >debug nearest</text>
+<text x="712.2" y="1159.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ts</text>
+<text x="815.9" y="1159.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >summary panel</text>
+<text x="712.2" y="1191.0" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC to</text>
+<text x="815.9" y="1191.0" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >show output</text>
+<text x="712.2" y="1222.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC tw</text>
+<text x="815.9" y="1222.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >watch file</text>
+<rect x="72.0" y="1017.2" width="573.2" height="318.3" rx="11.4" fill="#1f2335" fill-opacity="0.92" stroke="#292e42" stroke-width="1.5"/>
+<rect x="72.0" y="1029.6" width="4.6" height="293.4" rx="2.1" fill="#7aa2f7"/>
+<text x="97.9" y="1055.6" font-size="21.79" fill="#7aa2f7" font-weight="bold" text-anchor="start" letter-spacing="1">TOGGLES &amp; UI</text>
+<text x="97.9" y="1097.7" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC uf</text>
+<text x="251.5" y="1097.7" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >autoformat on save</text>
+<text x="97.9" y="1128.8" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ul  uL</text>
+<text x="251.5" y="1128.8" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >line / relative numbers</text>
+<text x="97.9" y="1159.9" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC uw</text>
+<text x="251.5" y="1159.9" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >word wrap</text>
+<text x="97.9" y="1191.1" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC ud</text>
+<text x="251.5" y="1191.1" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >diagnostics</text>
+<text x="97.9" y="1222.2" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC uh</text>
+<text x="251.5" y="1222.2" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >inlay hints</text>
+<text x="97.9" y="1253.3" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC us</text>
+<text x="251.5" y="1253.3" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >spelling</text>
+<text x="97.9" y="1284.4" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >SPC un</text>
+<text x="251.5" y="1284.4" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >dismiss notifications</text>
+<text x="97.9" y="1315.6" font-size="20.75" fill="#c0caf5" font-weight="bold" text-anchor="start" >&lt;C-/&gt;</text>
+<text x="251.5" y="1315.6" font-size="20.75" fill="#a9b1d6" font-weight="normal" text-anchor="start" >floating terminal</text>
+<text x="2488.0" y="1396.8" font-size="13.00" fill="#292e42" font-weight="normal" text-anchor="end" >regenerate: python3 ~/.config/hypr/wallpapers/gen_cheatsheets.py</text>
+</svg>

@@ -9,6 +9,9 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("waybar")
   hl.exec_cmd("hypridle")
 
+  -- Cheat-sheet wallpapers (hyprpaper.conf, wallpapers/gen_cheatsheets.py).
+  hl.exec_cmd("hyprpaper")
+
   -- Clipboard history for SUPER + CTRL + V.
   hl.exec_cmd("wl-paste --type text --watch cliphist store")
   hl.exec_cmd("wl-paste --type image --watch cliphist store")

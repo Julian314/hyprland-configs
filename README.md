@@ -10,7 +10,7 @@ Needs a Hyprland version with the Lua config (`hyprland.lua`, `hl.*` API), teste
 ```bash
 sudo pacman -S --needed \
   kitty dolphin waybar dunst hyprlauncher polkit-kde-agent \
-  hyprlock hypridle hyprsunset hyprpicker \
+  hyprlock hypridle hyprsunset hyprpicker hyprpaper \
   grim slurp satty wf-recorder wl-clipboard cliphist fzf \
   playerctl brightnessctl btop pavucontrol blueman libnotify
 
@@ -37,10 +37,12 @@ The file split matches Omarchy's `~/.config/hypr`:
 | `looknfeel.lua` | Omarchy's gaps, borders and animations (verbatim) |
 | `windows.lua` | Window rules: opacity, floating dialogs, PiP, browsers |
 | `bindings.lua` | Keybindings |
-| `autostart.lua` | polkit, dunst, waybar, hypridle, cliphist |
+| `autostart.lua` | polkit, dunst, waybar, hypridle, hyprpaper, cliphist |
 | `hypridle.conf` / `hyprlock.conf` / `hyprsunset.conf` | Idle (lock after 5 min), lock screen, nightlight |
 | `waybar/` | Top bar (symlinked to `~/.config/waybar`); per-monitor workspaces 1-5 |
 | `scripts/` | Small replacements for Omarchy menus: system menu, clipboard, screenshot, … |
+| `hyprpaper.conf` | Wallpaper per monitor (matched by description) |
+| `wallpapers/` | Cheat-sheet wallpapers: vim (left), git (center), LazyVim (right). Edit and rerun `gen_cheatsheets.py` (needs `rsvg-convert`) |
 
 ## Keybindings
 
