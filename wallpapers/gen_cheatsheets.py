@@ -20,11 +20,12 @@ FONT = "CaskaydiaMono Nerd Font Mono"  # Cascadia without ligatures (>> stays >>
 CHAR_W = 0.60  # advance width of the mono font, in em
 TOP_RESERVED = 30  # waybar height
 
-# tokyonight-night
-BG, BG_DARK, CARD, BORDER = "#1a1b26", "#16161e", "#1f2335", "#292e42"
-FG, FG_DARK, COMMENT = "#c0caf5", "#a9b1d6", "#565f89"
-BLUE, CYAN, GREEN, MAGENTA = "#7aa2f7", "#7dcfff", "#9ece6a", "#bb9af7"
-ORANGE, YELLOW, RED, TEAL = "#ff9e64", "#e0af68", "#f7768e", "#73daca"
+# Gotham (README.md). The names are kept from the old tokyonight palette so the
+# card colours below still read naturally: RED is crimson, YELLOW bat-gold, etc.
+BG, BG_DARK, CARD, BORDER = "#0b0b0d", "#050506", "#141317", "#2a2328"
+FG, FG_DARK, COMMENT = "#e6dfd3", "#b9b2a8", "#6b6268"
+BLUE, CYAN, GREEN, MAGENTA = "#7a8fa6", "#9fb8c4", "#8a9a5b", "#8e5ea2"
+ORANGE, YELLOW, RED, TEAL = "#d9622b", "#e8b923", "#c41e3a", "#5f8f86"
 
 # --------------------------------------------------------------------------
 # Content. A row is (keys, description); keys == "" makes a full-width note.

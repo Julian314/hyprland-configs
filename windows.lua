@@ -22,6 +22,11 @@ o.window(
 -- Terminal tag, used by the universal copy/paste bindings.
 o.window("(Alacritty|kitty|com.mitchellh.ghostty|foot|org\\.codeberg\\.dnkl\\.foot|wezterm|TUI\\..*)", { tag = "+terminal" })
 
+-- Terminals bring their own see-through background (kitty/kitty.conf,
+-- background_opacity) so the cheat-sheet wallpaper shows through. Keep the
+-- window itself opaque so the text stays crisp.
+o.window({ tag = "terminal" }, { tag = "-default-opacity", opacity = "1 1" })
+
 -- Browser tags and styling.
 o.window("((google-)?[cC]hrom(e|ium)|[bB]rave-browser|[mM]icrosoft-edge|Vivaldi-stable|helium)", { tag = "+chromium-based-browser" })
 o.window("([fF]irefox|zen|librewolf|[mM]ullvad[ -][bB]rowser|Tor Browser)", { tag = "+firefox-based-browser" })

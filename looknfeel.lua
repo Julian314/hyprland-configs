@@ -1,8 +1,9 @@
--- Omarchy's look'n'feel, copied from $OMARCHY_PATH/default/hypr/looknfeel.lua.
--- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
+-- Omarchy's look'n'feel ($OMARCHY_PATH/default/hypr/looknfeel.lua) in the
+-- Gotham colours: crimson borders, a faint red glow on the focused window.
+-- Palette in README.md. Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 
-local active_border_color = { colors = { "rgba(33ccffee)", "rgba(00ff99ee)" }, angle = 45 }
-local inactive_border_color = "rgba(595959aa)"
+local active_border_color = { colors = { "rgba(b3121fff)", "rgba(5c0a12ff)" }, angle = 45 }
+local inactive_border_color = "rgba(2a2328ff)"
 
 hl.config({
   general = {
@@ -24,7 +25,11 @@ hl.config({
     rounding = 0,
 
     shadow = {
-      enabled = false,
+      enabled = true,
+      range = 14,
+      render_power = 3,
+      color = "rgba(b3121f40)",
+      color_inactive = "rgba(00000066)",
     },
 
     blur = {
@@ -40,7 +45,7 @@ hl.config({
 
     groupbar = {
       font_size = 12,
-      font_family = "monospace",
+      font_family = "CaskaydiaMono Nerd Font",
       font_weight_active = "ultraheavy",
       font_weight_inactive = "normal",
       indicator_height = 1,
@@ -48,11 +53,11 @@ hl.config({
       height = 22,
       gaps_in = 5,
       gaps_out = 0,
-      text_color = "rgb(ffffff)",
-      text_color_inactive = "rgba(ffffff90)",
+      text_color = "rgb(e6dfd3)",
+      text_color_inactive = "rgba(8a8088ff)",
       col = {
-        active = "rgba(00000040)",
-        inactive = "rgba(00000020)",
+        active = "rgba(b3121f55)",
+        inactive = "rgba(14131799)",
       },
       gradients = true,
       gradient_rounding = 0,

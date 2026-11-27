@@ -1,7 +1,13 @@
 #!/bin/bash
 # System menu (SUPER + ESCAPE), standing in for Omarchy's `omarchy-menu system`.
+# Same Gotham rofi theme as the app launcher.
 
-choice=$(printf '%s\n' "Lock" "Suspend" "Logout" "Reboot" "Shutdown" | fzf --reverse --no-info --prompt="System> ")
+theme="$(dirname "$(readlink -f "$0")")/../rofi/gotham.rasi"
+bat=$'\U000f0b5f'
+
+choice=$(printf '%s\n' "Lock" "Suspend" "Logout" "Reboot" "Shutdown" |
+  rofi -dmenu -i -no-custom -p "$bat" -theme "$theme" \
+    -theme-str 'window { width: 360px; } listview { lines: 5; } entry { placeholder: "System"; }')
 
 case "$choice" in
   Lock) setsid -f hyprlock >/dev/null 2>&1 ;;

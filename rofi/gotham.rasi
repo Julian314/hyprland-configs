@@ -1,0 +1,113 @@
+/*
+ * Gotham: the shared rofi theme for the app launcher (SUPER + SPACE), the
+ * system menu (SUPER + ESCAPE) and clipboard history (SUPER + CTRL + V).
+ * A centred box in the spirit of Omarchy's Walker. Palette in README.md.
+ */
+
+* {
+    void:     #0a0a0c;
+    crypt:    #141317f2;
+    ash:      #2a2328;
+    bone:     #e6dfd3;
+    dust:     #8a8088;
+    crimson:  #b3121f;
+    haze:     #b3121f22;
+    gold:     #e8b923;
+
+    font:             "CaskaydiaMono Nerd Font 13";
+    background-color: transparent;
+    text-color:       @bone;
+    margin:           0;
+    padding:          0;
+    spacing:          0;
+}
+
+window {
+    location:         center;
+    anchor:           center;
+    width:            640px;
+    background-color: @crypt;
+    border:           2px;
+    border-color:     @crimson;
+    border-radius:    0;
+}
+
+mainbox {
+    children: [ inputbar, message, listview ];
+}
+
+inputbar {
+    children:         [ prompt, entry ];
+    spacing:          14px;
+    padding:          16px 20px;
+    background-color: @void;
+    border:           0 0 1px 0;
+    border-color:     @ash;
+}
+
+prompt {
+    text-color: @crimson;
+}
+
+entry {
+    placeholder:       "Search the shadows…";
+    placeholder-color: @dust;
+    cursor:            text;
+}
+
+message {
+    padding:      8px 20px;
+    border:       0 0 1px 0;
+    border-color: @ash;
+}
+
+textbox {
+    text-color: @dust;
+}
+
+listview {
+    lines:        8;
+    columns:      1;
+    fixed-height: true;
+    dynamic:      true;
+    scrollbar:    false;
+    padding:      8px 0;
+}
+
+element {
+    padding:      9px 17px;
+    spacing:      14px;
+    border:       0 0 0 3px;
+    border-color: transparent;
+}
+
+element normal.normal,
+element alternate.normal,
+element normal.active,
+element alternate.active {
+    background-color: transparent;
+    text-color:       @bone;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    text-color: @crimson;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @haze;
+    border-color:     @gold;
+    text-color:       @gold;
+}
+
+element-icon {
+    size: 24px;
+}
+
+element-text {
+    text-color:     inherit;
+    vertical-align: 0.5;
+    highlight:      bold #e8b923;
+}

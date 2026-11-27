@@ -1,0 +1,71 @@
+# Gotham notifications. Started by autostart.lua with `dunst -config`.
+# Palette in README.md.
+
+[global]
+    monitor = 0
+    follow = mouse
+
+    width = 380
+    height = (0, 300)
+    origin = top-right
+    offset = (14, 44)
+    notification_limit = 5
+
+    progress_bar = true
+    progress_bar_frame_width = 1
+    progress_bar_corner_radius = 0
+
+    padding = 14
+    horizontal_padding = 16
+    text_icon_padding = 14
+    gap_size = 8
+    separator_height = 2
+    separator_color = frame
+    frame_width = 2
+    corner_radius = 0
+    transparency = 0
+
+    font = CaskaydiaMono Nerd Font 11
+    line_height = 2
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = middle
+    show_age_threshold = 60
+    ignore_newline = no
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = no
+
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    sticky_history = yes
+    history_length = 30
+    browser = /usr/bin/xdg-open
+    mouse_left_click = do_action, close_current
+    mouse_middle_click = close_all
+    mouse_right_click = close_current
+
+[urgency_low]
+    background = "#141317f2"
+    foreground = "#8a8088"
+    frame_color = "#2a2328"
+    highlight = "#5c0a12"
+    timeout = 4
+
+[urgency_normal]
+    background = "#141317f2"
+    foreground = "#e6dfd3"
+    frame_color = "#b3121f"
+    highlight = "#b3121f"
+    timeout = 6
+
+[urgency_critical]
+    background = "#0a0a0cf2"
+    foreground = "#e6dfd3"
+    frame_color = "#e8b923"
+    highlight = "#e8b923"
+    timeout = 0

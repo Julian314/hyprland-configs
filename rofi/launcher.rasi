@@ -1,0 +1,13 @@
+// App launcher (SUPER + SPACE), see bindings.lua.
+
+configuration {
+    modi:                "drun";
+    show-icons:          true;
+    icon-theme:          "breeze-dark";
+    drun-display-format: "{name}";
+    display-drun:        "󰭟";
+    matching:            "fuzzy";
+    sort:                true;
+}
+
+@theme "~/.config/hypr/rofi/gotham.rasi"

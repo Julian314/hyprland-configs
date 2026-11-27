@@ -7,7 +7,8 @@ local browser = "librewolf"
 local firefox = "firefox"
 local private_browser = "cd ~/.local/share/mullvad-browser/ && ./start-mullvad-browser.desktop"
 local file_manager = "dolphin"
-local launcher = "pkill -x hyprlauncher || hyprlauncher"
+-- Gotham-themed rofi (rofi/launcher.rasi); pressing again closes it.
+local launcher = "pkill -x rofi || rofi -show drun -config " .. o.shell_quote(o.config_dir .. "/rofi/launcher.rasi")
 
 ------------------------------------------------------------------------------
 -- Applications (bindings/applications.lua)
@@ -70,7 +71,7 @@ end
 o.bind("SUPER + C", "Universal copy", universal_clipboard_shortcut("CTRL", "C", "CTRL", "Insert"))
 o.bind("SUPER + V", "Universal paste", universal_clipboard_shortcut("CTRL", "V", "SHIFT", "Insert"))
 o.bind("SUPER + X", "Universal cut", send_shortcut_once("CTRL", "X"))
-o.bind("SUPER + CTRL + V", "Clipboard manager", o.tui(o.script("clipboard-menu")))
+o.bind("SUPER + CTRL + V", "Clipboard manager", o.script("clipboard-menu"))
 
 ------------------------------------------------------------------------------
 -- Tiling (bindings/tiling.lua)
@@ -269,8 +270,8 @@ o.bind("SUPER + ALT + mouse_up", "Previous window in group", hl.dsp.group.prev()
 
 o.bind("SUPER + SPACE", "App launcher", launcher)
 o.bind("SUPER + ALT + SPACE", "App launcher", launcher)
-o.bind("SUPER + ESCAPE", "System menu", o.tui(o.script("system-menu")))
-o.bind("XF86PowerOff", "Power menu", o.tui(o.script("system-menu")), { locked = true })
+o.bind("SUPER + ESCAPE", "System menu", o.script("system-menu"))
+o.bind("XF86PowerOff", "Power menu", o.script("system-menu"), { locked = true })
 
 -- Write the described bindings to a file and page through them.
 o.bind("SUPER + K", "Keybindings", function()

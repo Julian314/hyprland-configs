@@ -5,7 +5,7 @@ hl.on("hyprland.start", function()
 
   -- Stand-ins for the Omarchy shell: polkit agent, notifications, bar, idle lock.
   hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
-  hl.exec_cmd("dunst")
+  hl.exec_cmd("dunst -config " .. o.shell_quote(o.config_dir .. "/dunst/dunstrc"))
   hl.exec_cmd("waybar")
   hl.exec_cmd("hypridle")
 
